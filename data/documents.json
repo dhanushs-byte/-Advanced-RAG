@@ -1,0 +1,122 @@
+[
+  {
+    "filename": "leave_policy.pdf",
+    "page": 4,
+    "doc_type": "policy",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "public",
+    "access_level": 0,
+    "text": "Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward."
+  },
+  {
+    "filename": "leave_policy.pdf",
+    "page": 5,
+    "doc_type": "policy",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "public",
+    "access_level": 0,
+    "text": "Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days."
+  },
+  {
+    "filename": "remote_work_policy.pdf",
+    "page": 2,
+    "doc_type": "policy",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "internal",
+    "access_level": 1,
+    "text": "Employees may request up to two remote work days per week with manager approval. Teams may set office attendance days based on operational needs."
+  },
+  {
+    "filename": "recruitment_process.pdf",
+    "page": 3,
+    "doc_type": "process",
+    "department": "HR",
+    "year": 2025,
+    "confidentiality": "internal",
+    "access_level": 1,
+    "text": "The recruitment process includes application screening, a technical interview, and a final HR discussion. Hiring managers document interview feedback within two working days."
+  },
+  {
+    "filename": "salary_review.pdf",
+    "page": 7,
+    "doc_type": "policy",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "confidential",
+    "access_level": 3,
+    "text": "Annual salary reviews are coordinated by HR. Individual compensation details are confidential and accessible only to authorized HR administrators."
+  },
+  {
+    "filename": "it_security.pdf",
+    "page": 1,
+    "doc_type": "policy",
+    "department": "IT",
+    "year": 2026,
+    "confidentiality": "internal",
+    "access_level": 1,
+    "text": "Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents should be reported to the IT help desk immediately."
+  },
+  {
+    "filename": "expense_policy.pdf",
+    "page": 6,
+    "doc_type": "policy",
+    "department": "Finance",
+    "year": 2026,
+    "confidentiality": "public",
+    "access_level": 0,
+    "text": "Business travel expenses require receipts. Expense claims should be submitted within 30 calendar days after the trip ends. Manager approval is required before reimbursement."
+  },
+  {
+    "filename": "performance_review.pdf",
+    "page": 2,
+    "doc_type": "process",
+    "department": "HR",
+    "year": 2024,
+    "confidentiality": "internal",
+    "access_level": 1,
+    "text": "The 2024 performance review process used a mid-year check-in and an annual review. This document is retained for historical reference and is superseded by current guidance."
+  },
+  {
+    "filename": "onboarding_guide.pdf",
+    "page": 2,
+    "doc_type": "guide",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "public",
+    "access_level": 0,
+    "text": "New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team."
+  },
+  {
+    "filename": "procurement_policy.pdf",
+    "page": 4,
+    "doc_type": "policy",
+    "department": "Finance",
+    "year": 2025,
+    "confidentiality": "internal",
+    "access_level": 1,
+    "text": "Purchases above the department threshold require at least two vendor quotations and approval from the budget owner."
+  },
+  {
+    "filename": "benefits_guide.pdf",
+    "page": 8,
+    "doc_type": "guide",
+    "department": "HR",
+    "year": 2026,
+    "confidentiality": "public",
+    "access_level": 0,
+    "text": "The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance."
+  },
+  {
+    "filename": "data_retention.pdf",
+    "page": 5,
+    "doc_type": "policy",
+    "department": "IT",
+    "year": 2025,
+    "confidentiality": "internal",
+    "access_level": 1,
+    "text": "System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel."
+  }
+]

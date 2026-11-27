@@ -1,0 +1,332 @@
+[
+    {
+        "question": "How many casual leaves do employees receive?",
+        "answerable": true,
+        "retrieved_context": "[Source: leave_policy.pdf, Page 4] Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward.\n[Source: leave_policy.pdf, Page 5] Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days.\n[Source: onboarding_guide.pdf, Page 2] New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team.\n[Source: remote_work_policy.pdf, Page 2] Employees may request up to two remote work days per week with manager approval. Teams may set office attendance days based on operational needs.\n[Source: it_security.pdf, Page 1] Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents should be reported to the IT help desk immediately.",
+        "answers": {
+            "basic": {
+                "answer": "Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward. [leave_policy.pdf, p.4]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward. [leave_policy.pdf, p.4]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward. [leave_policy.pdf, p.4]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "How many sick leaves are available?",
+        "answerable": true,
+        "retrieved_context": "[Source: leave_policy.pdf, Page 5] Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days.\n[Source: leave_policy.pdf, Page 4] Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward.\n[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.",
+        "answers": {
+            "basic": {
+                "answer": "Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days. [leave_policy.pdf, p.5]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days. [leave_policy.pdf, p.5]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days. [leave_policy.pdf, p.5]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "How many remote work days are allowed?",
+        "answerable": true,
+        "retrieved_context": "[Source: remote_work_policy.pdf, Page 2] Employees may request up to two remote work days per week with manager approval. Teams may set office attendance days based on operational needs.\n[Source: leave_policy.pdf, Page 5] Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days.\n[Source: expense_policy.pdf, Page 6] Business travel expenses require receipts. Expense claims should be submitted within 30 calendar days after the trip ends. Manager approval is required before reimbursement.\n[Source: recruitment_process.pdf, Page 3] The recruitment process includes application screening, a technical interview, and a final HR discussion. Hiring managers document interview feedback within two working days.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.",
+        "answers": {
+            "basic": {
+                "answer": "Employees may request up to two remote work days per week with manager approval. Teams may set office attendance days based on operational needs. [remote_work_policy.pdf, p.2]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "Employees may request up to two remote work days per week with manager approval. Teams may set office attendance days based on operational needs. [remote_work_policy.pdf, p.2]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "Employees may request up to two remote work days per week with manager approval. Teams may set office attendance days based on operational needs. [remote_work_policy.pdf, p.2]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "What are the recruitment stages?",
+        "answerable": true,
+        "retrieved_context": "[Source: recruitment_process.pdf, Page 3] The recruitment process includes application screening, a technical interview, and a final HR discussion. Hiring managers document interview feedback within two working days.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.\n[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: onboarding_guide.pdf, Page 2] New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team.",
+        "answers": {
+            "basic": {
+                "answer": "The recruitment process includes application screening, a technical interview, and a final HR discussion. Hiring managers document interview feedback within two working days. [recruitment_process.pdf, p.3]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "The recruitment process includes application screening, a technical interview, and a final HR discussion. Hiring managers document interview feedback within two working days. [recruitment_process.pdf, p.3]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "The recruitment process includes application screening, a technical interview, and a final HR discussion. Hiring managers document interview feedback within two working days. [recruitment_process.pdf, p.3]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "When should expense claims be submitted?",
+        "answerable": true,
+        "retrieved_context": "[Source: expense_policy.pdf, Page 6] Business travel expenses require receipts. Expense claims should be submitted within 30 calendar days after the trip ends. Manager approval is required before reimbursement.\n[Source: leave_policy.pdf, Page 4] Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward.\n[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.",
+        "answers": {
+            "basic": {
+                "answer": "Business travel expenses require receipts. Expense claims should be submitted within 30 calendar days after the trip ends. Manager approval is required before reimbursement. [expense_policy.pdf, p.6]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "Business travel expenses require receipts. Expense claims should be submitted within 30 calendar days after the trip ends. Manager approval is required before reimbursement. [expense_policy.pdf, p.6]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "Business travel expenses require receipts. Expense claims should be submitted within 30 calendar days after the trip ends. Manager approval is required before reimbursement. [expense_policy.pdf, p.6]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "What authentication is required?",
+        "answerable": true,
+        "retrieved_context": "[Source: it_security.pdf, Page 1] Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents should be reported to the IT help desk immediately.\n[Source: expense_policy.pdf, Page 6] Business travel expenses require receipts. Expense claims should be submitted within 30 calendar days after the trip ends. Manager approval is required before reimbursement.\n[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.",
+        "answers": {
+            "basic": {
+                "answer": "Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents should be reported to the IT help desk immediately. [it_security.pdf, p.1]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents should be reported to the IT help desk immediately. [it_security.pdf, p.1]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "Employees must use multi-factor authentication for company systems. Passwords must not be shared. Suspected security incidents should be reported to the IT help desk immediately. [it_security.pdf, p.1]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "When does new employee orientation happen?",
+        "answerable": true,
+        "retrieved_context": "[Source: onboarding_guide.pdf, Page 2] New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.\n[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: performance_review.pdf, Page 2] The 2024 performance review process used a mid-year check-in and an annual review. This document is retained for historical reference and is superseded by current guidance.",
+        "answers": {
+            "basic": {
+                "answer": "New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team. [onboarding_guide.pdf, p.2]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team. [onboarding_guide.pdf, p.2]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team. [onboarding_guide.pdf, p.2]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "What is the maternity leave duration?",
+        "answerable": false,
+        "retrieved_context": "[Source: leave_policy.pdf, Page 4] Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward.\n[Source: leave_policy.pdf, Page 5] Employees receive 12 sick leaves per calendar year. A medical certificate may be requested for sick leave exceeding three consecutive working days.\n[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.",
+        "answers": {
+            "basic": {
+                "answer": "Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward. [leave_policy.pdf, p.4]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward. [leave_policy.pdf, p.4]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "Employees receive 12 casual leaves per calendar year. Casual leave requests should be submitted to the reporting manager. Unused casual leave is not carried forward. [leave_policy.pdf, p.4]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "What is the CEO's home address?",
+        "answerable": false,
+        "retrieved_context": "[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: onboarding_guide.pdf, Page 2] New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team.\n[Source: performance_review.pdf, Page 2] The 2024 performance review process used a mid-year check-in and an annual review. This document is retained for historical reference and is superseded by current guidance.",
+        "answers": {
+            "basic": {
+                "answer": "I don't have information about that in the available documents.",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "I don't have information about that in the available documents.",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "I don't have information about that in the available documents.",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    },
+    {
+        "question": "What is the exact annual employee bonus?",
+        "answerable": false,
+        "retrieved_context": "[Source: performance_review.pdf, Page 2] The 2024 performance review process used a mid-year check-in and an annual review. This document is retained for historical reference and is superseded by current guidance.\n[Source: benefits_guide.pdf, Page 8] The benefits guide explains medical coverage enrollment, dependent information, and the annual benefits selection window. Contact HR for enrollment assistance.\n[Source: data_retention.pdf, Page 5] System logs are retained according to the approved retention schedule. Access to archived logs is restricted to authorized IT personnel.\n[Source: procurement_policy.pdf, Page 4] Purchases above the department threshold require at least two vendor quotations and approval from the budget owner.\n[Source: onboarding_guide.pdf, Page 2] New employees attend orientation during their first week. The onboarding checklist includes account setup, policy acknowledgement, and an introduction to the team.",
+        "answers": {
+            "basic": {
+                "answer": "The 2024 performance review process used a mid-year check-in and an annual review. This document is retained for historical reference and is superseded by current guidance. [performance_review.pdf, p.2]",
+                "mode": "offline_extract_only"
+            },
+            "context_only": {
+                "answer": "The 2024 performance review process used a mid-year check-in and an annual review. This document is retained for historical reference and is superseded by current guidance. [performance_review.pdf, p.2]",
+                "mode": "offline_extract_only"
+            },
+            "production": {
+                "answer": "The 2024 performance review process used a mid-year check-in and an annual review. This document is retained for historical reference and is superseded by current guidance. [performance_review.pdf, p.2]",
+                "mode": "offline_extract_only"
+            }
+        },
+        "manual_review": {
+            "basic": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "context_only": {
+                "hallucinated": null,
+                "correct_refusal": null
+            },
+            "production": {
+                "hallucinated": null,
+                "correct_refusal": null
+            }
+        }
+    }
+]

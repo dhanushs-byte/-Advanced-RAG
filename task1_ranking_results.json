@@ -1,0 +1,74 @@
+[
+    {
+        "question": "How many casual leaves do employees receive?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 887.77
+    },
+    {
+        "question": "How many sick leaves are available?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 202.61
+    },
+    {
+        "question": "How many remote work days can employees request?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 209.7
+    },
+    {
+        "question": "What are the recruitment stages?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 201.52
+    },
+    {
+        "question": "Who can access individual salary information?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 219.96
+    },
+    {
+        "question": "What authentication is required?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 209.24
+    },
+    {
+        "question": "When should expense claims be submitted?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 247.29
+    },
+    {
+        "question": "What was the old 2024 performance review process?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 265.6
+    },
+    {
+        "question": "When does new employee orientation happen?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 196.59
+    },
+    {
+        "question": "How many vendor quotations are required?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 169.99
+    },
+    {
+        "question": "What does the benefits guide cover?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 178.62
+    },
+    {
+        "question": "How long are system logs retained?",
+        "rank_before": 1,
+        "rank_after": 1,
+        "rerank_latency_ms": 166.37
+    }
+]
